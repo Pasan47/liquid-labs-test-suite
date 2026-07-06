@@ -1,0 +1,29 @@
+[
+  {
+    "loan_amount": "10000",
+    "interest": "5",
+    "years": "5",
+    "months": "0",
+    "expected_monthly": "188.71",
+    "actual_total": "11322.74",
+    "actual_interest": "1322.74"
+  },
+  {
+    "loan_amount": "50000",
+    "interest": "15",
+    "years": "10",
+    "months": "0",
+    "expected_monthly": "806.67",
+    "actual_total": "96800.97",
+    "actual_interest": "46800.97"
+  },
+  {
+    "loan_amount": "12000",
+    "interest": "0",
+    "years": "1",
+    "months": "0",
+    "expected_monthly": "1000.00",
+    "actual_total": "12000.00",
+    "actual_interest": "0.00"
+  }
+]
